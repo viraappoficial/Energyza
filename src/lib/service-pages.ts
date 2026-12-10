@@ -120,6 +120,7 @@ export const servicePages: ServicePage[] = [
     items: [
       "Iluminação residencial e comercial",
       "Iluminação de fachada em LED",
+      "Letreiros luminosos em LED para fachada",
       "Pontos de luz e circuitos de iluminação",
       "Projeto elétrico para reforma ou obra nova",
     ],
